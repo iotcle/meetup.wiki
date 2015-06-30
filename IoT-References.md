@@ -1,4 +1,5 @@
-## Communication protocols?
+## Communication protocols
+#### http://coap.technology/spec.html (HTTP implementation)
 #### http://www.eclipse.org/community/eclipse_newsletter/2014/february/article2.php 
 #### Two of the most promising for small devices are MQTT and CoAP.
 
