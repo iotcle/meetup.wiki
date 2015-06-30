@@ -10,6 +10,7 @@
 - Have a range of implementations
 - MQTT gives flexibility in communication patterns and acts purely as a pipe for binary data.
 - CoAP is designed for interoperability with the web.
+
 ## Vendors
 ## Communities
 ## Tools
